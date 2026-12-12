@@ -4,13 +4,13 @@
    "ts": "2026-11-18",
    "why": "round1:ad:applive/byt"
   },
-  "http://38.75.136.137:98/gslb/dsdqbv/bjws.m3u8?auth=test20251009": {
-   "ts": "2026-12-11",
-   "why": "round1:ad:applive/102"
-  },
   "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009": {
    "ts": "2026-11-18",
    "why": "round1:ad:applive/byt"
+  },
+  "http://38.75.136.137:98/gslb/dsdqbv/cctv10.m3u8?auth=test20251009": {
+   "ts": "2026-12-12",
+   "why": "round1:ad:applive/105"
   },
   "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009": {
    "ts": "2026-11-18",
@@ -208,10 +208,6 @@
    "ts": "2026-11-18",
    "why": "round1:ad:applive/byt"
   },
-  "http://38.75.136.137:98/gslb/dsdqbv/gswsmd.m3u8?auth=test20251009": {
-   "ts": "2026-12-12",
-   "why": "round1:ad:applive/102"
-  },
   "http://38.75.136.137:98/gslb/dsdqbv/gxwshd.m3u8?auth=test20251009": {
    "ts": "2026-11-14",
    "why": "round2:ad:applive/yss"
@@ -340,10 +336,6 @@
    "ts": "2026-11-14",
    "why": "round1:ad:applive/102"
   },
-  "http://38.75.136.137:98/gslb/dsdqbv/ysjpmd.m3u8?auth=test20251009": {
-   "ts": "2026-12-11",
-   "why": "round1:ad:applive/yss"
-  },
   "http://38.75.136.137:98/gslb/dsdqbv/zjwshd.m3u8?auth=test20251009": {
    "ts": "2026-11-18",
    "why": "round2:ad:applive/105"
@@ -383,10 +375,6 @@
   "http://38.75.136.137:98/gslb/dsdqpub/cctv13md.m3u8?auth=testpub": {
    "ts": "2026-11-13",
    "why": "round1:ad:applive/mkt"
-  },
-  "http://38.75.136.137:98/gslb/dsdqpub/cctv14.m3u8?auth=testpub": {
-   "ts": "2026-12-11",
-   "why": "round1:ad:applive/yss"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/cctv17hd.m3u8?auth=testpub": {
    "ts": "2026-11-17",
@@ -443,10 +431,6 @@
   "http://38.75.136.137:98/gslb/dsdqpub/cctv7hd.m3u8?auth=testpub": {
    "ts": "2026-12-04",
    "why": "round1:ad:applive/102"
-  },
-  "http://38.75.136.137:98/gslb/dsdqpub/cctv8hd.m3u8?auth=testpub": {
-   "ts": "2026-12-12",
-   "why": "round1:ad:applive/105"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/cctv8md.m3u8?auth=testpub": {
    "ts": "2026-11-17",
@@ -515,6 +499,10 @@
   "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub": {
    "ts": "2026-11-17",
    "why": "round1:ad:applive/mkt"
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/gdgj.m3u8?auth=testpub": {
+   "ts": "2026-12-12",
+   "why": "round1:ad:applive/yss"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub": {
    "ts": "2026-11-17",
@@ -692,10 +680,6 @@
    "ts": "2026-12-12",
    "why": "round2:ad:applive/102"
   },
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjws": {
-   "ts": "2026-12-04",
-   "why": "round1:ad:applive/byt"
-  },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv10hd": {
    "ts": "2026-11-13",
    "why": "round1:ad:applive/cctv10md"
@@ -703,10 +687,6 @@
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv10md": {
    "ts": "2026-11-14",
    "why": "round1:ad:applive/mkt"
-  },
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv11": {
-   "ts": "2026-12-08",
-   "why": "unstable:live/105|live/yss"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv11hd": {
    "ts": "2026-12-11",
@@ -728,13 +708,9 @@
    "ts": "2026-11-17",
    "why": "round1:ad:applive/102"
   },
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14": {
-   "ts": "2026-12-07",
-   "why": "round1:ad:applive/105"
-  },
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15": {
-   "ts": "2026-12-08",
-   "why": "unstable:live/105|live/mkt"
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv16": {
+   "ts": "2026-12-12",
+   "why": "round1:ad:applive/102"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd": {
    "ts": "2026-11-13",
@@ -860,6 +836,10 @@
    "ts": "2026-12-12",
    "why": "round2:ad:applive/105"
   },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chchcmd": {
+   "ts": "2026-12-12",
+   "why": "round1:ad:applive/byt"
+  },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cwjd": {
    "ts": "2026-12-11",
    "why": "round1:ad:applive/cwjd"
@@ -912,6 +892,10 @@
    "ts": "2026-11-17",
    "why": "round1:ad:applive/byt"
   },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbws": {
+   "ts": "2026-12-12",
+   "why": "round1:ad:applive/yss"
+  },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd": {
    "ts": "2026-11-19",
    "why": "round1:ad:applive/hews"
@@ -944,6 +928,10 @@
    "ts": "2026-11-17",
    "why": "round1:ad:applive/yss"
   },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jsws": {
+   "ts": "2026-12-12",
+   "why": "round1:ad:applive/105"
+  },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd": {
    "ts": "2026-11-15",
    "why": "round2:ad:applive/102"
@@ -971,10 +959,6 @@
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws": {
    "ts": "2026-11-13",
    "why": "round1:ad:applive/nmgws"
-  },
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgwsmd": {
-   "ts": "2026-12-11",
-   "why": "round1:ad:applive/105"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss": {
    "ts": "2026-12-11",
@@ -1051,10 +1035,6 @@
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ysjp": {
    "ts": "2026-12-12",
    "why": "round1:ad:applive/yss"
-  },
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ysjpmd": {
-   "ts": "2026-12-11",
-   "why": "round1:ad:applive/102"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq": {
    "ts": "2026-12-11",
@@ -1187,6 +1167,13 @@
    "rounds": 4,
    "ts": "2026-12-12"
   },
+  "http://38.75.136.137:98/gslb/dsdqbv/hnwshd.m3u8?auth=test20251009": {
+   "final": "http://69.197.146.146:82/live/hnws.m3u8?jsbt=1797079584&jsbk=7d2c4e38a58bc256657553dce5e077bd",
+   "hits": 1,
+   "key": "live/hnws",
+   "rounds": 4,
+   "ts": "2026-12-12"
+  },
   "http://38.75.136.137:98/gslb/dsdqbv/hxws.m3u8?auth=test20251009": {
    "final": "http://69.197.146.138:82/live/hxws.m3u8?jsbt=1797048421&jsbk=2ebabc3c8b3c06d3693f5e20ad20d82b",
    "hits": 1,
@@ -1292,24 +1279,10 @@
    "rounds": 4,
    "ts": "2026-12-12"
   },
-  "http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub": {
-   "final": "http://208.110.70.90:82/live/cctv1.m3u8?jsbt=1797069986&jsbk=58e38cb9bf6d476723fd59f993216b92",
-   "hits": 1,
-   "key": "live/cctv1",
-   "rounds": 4,
-   "ts": "2026-12-12"
-  },
   "http://38.75.136.137:98/gslb/dsdqpub/cctv3md.m3u8?auth=testpub": {
    "final": "http://192.187.98.98:82/live/cctv3md.m3u8?jsbt=1797069986&jsbk=491ff1367ee526eeb76484f22350a7db",
    "hits": 1,
    "key": "live/cctv3md",
-   "rounds": 4,
-   "ts": "2026-12-12"
-  },
-  "http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub": {
-   "final": "http://208.110.70.90:82/live/cctv6.m3u8?jsbt=1797069986&jsbk=eba22f06796303e7aa6896205fb2d0dc",
-   "hits": 1,
-   "key": "live/cctv6",
    "rounds": 4,
    "ts": "2026-12-12"
   },

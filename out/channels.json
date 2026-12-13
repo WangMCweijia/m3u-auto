@@ -2,17 +2,17 @@
  "meta": {
   "sourceVersion": 20251030,
   "sourceName": "channel_ktvjsnd-20251030.zip",
-  "serTime": 1797145701,
+  "serTime": 1797156022,
   "channelCount": 2976,
   "gslbGate": {
-   "candidates": 655,
+   "candidates": 472,
    "passed": 79,
-   "dropped": 576
+   "dropped": 393
   },
-  "poolDropped": 19
+  "poolDropped": 0
  },
- "channelCount": 443,
- "lineCount": 542,
+ "channelCount": 449,
+ "lineCount": 565,
  "channels": [
   {
    "tvgId": "cctv1",
@@ -22,6 +22,7 @@
    "ename": "",
    "urls": [
     "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
+    "http://198.204.228.26/live/cctv1hd.m3u8",
     "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009"
    ]
   },
@@ -45,6 +46,7 @@
    "ename": "cctv3md",
    "urls": [
     "http://204.12.221.218:8181/3m1080p/cctv3.m3u8",
+    "http://198.204.228.26/live/cctv3hd.m3u8",
     "http://192.151.150.154/live/cctv3hd.m3u8",
     "http://38.75.136.137:98/gslb/dsdqbv/cctv3md.m3u8?auth=test20251009",
     "http://38.75.136.137:98/gslb/dsdqpub/cctv3md.m3u8?auth=testpub"
@@ -93,8 +95,10 @@
    "logo": "http://tb.91kds.cn/tb/cctv.png",
    "ename": "cctv6hd",
    "urls": [
+    "http://198.204.228.26/live/cctv6hd.m3u8",
     "http://204.12.221.218:8181/3m1080p/cctv6.m3u8",
     "http://173.208.212.130:8181/1080p/cctv6.m3u8",
+    "http://192.151.150.154/live/cctv6hd.m3u8",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd"
    ]
   },
@@ -116,7 +120,9 @@
    "ename": "",
    "urls": [
     "http://204.12.221.218:8181/3m1080p/cctv8.m3u8",
-    "http://173.208.212.130:8181/1080p/cctv8.m3u8"
+    "http://198.204.228.26/live/cctv8hd.m3u8",
+    "http://173.208.212.130:8181/1080p/cctv8.m3u8",
+    "http://192.151.150.154/live/cctv8hd.m3u8"
    ]
   },
   {
@@ -189,6 +195,7 @@
    "ename": "cctv12",
    "urls": [
     "http://play.kankanlive.com/live/1698423511884917.m3u8",
+    "http://192.151.150.154/live/cctv12hd.m3u8",
     "http://38.75.136.137:98/gslb/dsdqpub/cctv12md.m3u8?auth=testpub"
    ]
   },
@@ -214,6 +221,7 @@
    "ename": "cctv14",
    "urls": [
     "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
+    "http://198.204.228.26/live/cctv14hd.m3u8",
     "http://173.208.212.130:8181/1080p/cctv14.m3u8",
     "http://play.kankanlive.com/live/1698423575756915.m3u8",
     "http://192.151.150.154/live/cctv14hd.m3u8",
@@ -256,6 +264,7 @@
    "ename": "cctv17",
    "urls": [
     "http://204.12.221.218:8181/3m1080p/cctv17.m3u8",
+    "http://198.204.228.26/live/cctv17hd.m3u8",
     "http://play.kankanlive.com/live/1698423272597921.m3u8",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17md"
@@ -340,6 +349,16 @@
    ]
   },
   {
+   "tvgId": "ssws",
+   "name": "三沙卫视",
+   "group": "卫视",
+   "logo": "",
+   "ename": "",
+   "urls": [
+    "http://198.204.228.26/live/ssws.m3u8"
+   ]
+  },
+  {
    "tvgId": "dfws",
    "name": "东方卫视",
    "group": "卫视",
@@ -387,7 +406,8 @@
    "logo": "",
    "ename": "",
    "urls": [
-    "http://192.151.150.154/live/xmws.m3u8"
+    "http://192.151.150.154/live/xmws.m3u8",
+    "http://198.204.228.26/live/xmws.m3u8"
    ]
   },
   {
@@ -418,6 +438,7 @@
    "logo": "http://tb.91kds.cn/tb/nxws.jpg",
    "ename": "nxws",
    "urls": [
+    "http://198.204.228.26/live/nxws.m3u8",
     "http://38.75.136.137:98/gslb/dsdqbv/nxws.m3u8?auth=test20251009"
    ]
   },
@@ -439,6 +460,7 @@
    "logo": "http://tb.91kds.cn/tb/sdws.jpg",
    "ename": "sdws4k",
    "urls": [
+    "http://198.204.228.26/live/sdwshd.m3u8",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdws4k",
     "http://38.75.136.137:98/gslb/dsdqpub/sdws4k.m3u8?auth=testpub",
     "http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009",
@@ -466,12 +488,23 @@
    ]
   },
   {
+   "tvgId": "gxws",
+   "name": "广西卫视",
+   "group": "卫视",
+   "logo": "",
+   "ename": "",
+   "urls": [
+    "http://198.204.228.26/live/gxwshd.m3u8"
+   ]
+  },
+  {
    "tvgId": "xjws",
    "name": "新疆卫视",
    "group": "卫视",
    "logo": "http://tb.91kds.cn/tb/xjws.png",
    "ename": "xjws",
    "urls": [
+    "http://198.204.228.26/live/xjws.m3u8",
     "http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub"
    ]
   },
@@ -589,7 +622,8 @@
    "logo": "",
    "ename": "",
    "urls": [
-    "http://198.204.228.26/live/lnwshd.m3u8"
+    "http://198.204.228.26/live/lnwshd.m3u8",
+    "http://204.12.221.218:8181/3m1080p/lnws.m3u8"
    ]
   },
   {
@@ -986,13 +1020,13 @@
    ]
   },
   {
-   "tvgId": "sxxzdi1",
-   "name": "定襄综合",
+   "tvgId": "sxlfaz1",
+   "name": "安泽综合",
    "group": "山西",
-   "logo": "http://tb.91kds.cn/tb/sxxzdi.jpg",
-   "ename": "sxxzdi1",
+   "logo": "http://tb.91kds.cn/tb/sxlfaz.jpg",
+   "ename": "sxlfaz1",
    "urls": [
-    "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8"
+    "https://qnwjgp6u.live.sxmty.com/live/hls/dbc13d75496d4203ae47dbefbc4ecec2/f6f863a0944346819c63bb413b5bd35c.m3u8"
    ]
   },
   {
@@ -1046,16 +1080,6 @@
    ]
   },
   {
-   "tvgId": "sxdtzy1",
-   "name": "左云电视台",
-   "group": "山西",
-   "logo": "http://tb.91kds.cn/tb/sxdtzy.jpg",
-   "ename": "sxdtzy1",
-   "urls": [
-    "https://wu31afbh.live.sxmty.com/live/hls/c5a0ebd3e73b4c4cbc91ea3b9abf1f54/51859030f2384070bf5bedce43126f6b-1.m3u8"
-   ]
-  },
-  {
    "tvgId": "sxycwr1",
    "name": "万荣综合频道",
    "group": "山西",
@@ -1096,16 +1120,6 @@
    ]
   },
   {
-   "tvgId": "sxjzpy1",
-   "name": "平遥新闻综合",
-   "group": "山西",
-   "logo": "http://tb.91kds.cn/tb/sxpytv.jpg",
-   "ename": "sxjzpy1",
-   "urls": [
-    "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8"
-   ]
-  },
-  {
    "tvgId": "sxszpl1",
    "name": "平鲁综合频道",
    "group": "山西",
@@ -1113,6 +1127,26 @@
    "ename": "sxszpl1",
    "urls": [
     "http://player4.juyun.tv/tv/167019161.m3u8"
+   ]
+  },
+  {
+   "tvgId": "sxszyx1",
+   "name": "应县综合频道",
+   "group": "山西",
+   "logo": "http://tb.91kds.cn/tb/sxszyx.jpg",
+   "ename": "sxszyx1",
+   "urls": [
+    "https://cne0olai.live.sxmty.com/live/hls/3d9cfc6ac6604466a12727a064ab3866/383056f4f71d45e7ae59ce4c21cf3a9a-1.m3u8"
+   ]
+  },
+  {
+   "tvgId": "sxszhr1",
+   "name": "怀仁综合频道",
+   "group": "山西",
+   "logo": "http://tb.91kds.cn/tb/sxszhr.jpg",
+   "ename": "sxszhr1",
+   "urls": [
+    "http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8"
    ]
   },
   {
@@ -1818,6 +1852,16 @@
    ]
   },
   {
+   "tvgId": "jswxtv1",
+   "name": "无锡新闻综合",
+   "group": "江苏",
+   "logo": "http://tb.91kds.cn/tb/jswxtv.jpg",
+   "ename": "jswxtv1",
+   "urls": [
+    "http://m.m3u8.wifiwx.com/live/wifiwx-239.m3u8"
+   ]
+  },
+  {
    "tvgId": "jswxtv6",
    "name": "无锡移动电视",
    "group": "江苏",
@@ -2102,16 +2146,6 @@
    ]
   },
   {
-   "tvgId": "zjjhyw1",
-   "name": "义乌新闻综合",
-   "group": "浙江",
-   "logo": "http://tb.91kds.cn/tb/zjywtv.jpg",
-   "ename": "zjjhyw1",
-   "urls": [
-    "https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine"
-   ]
-  },
-  {
    "tvgId": "zjlsyh1",
    "name": "云和新闻综合",
    "group": "浙江",
@@ -2182,6 +2216,16 @@
    ]
   },
   {
+   "tvgId": "zjsxxc1",
+   "name": "新昌新闻综合",
+   "group": "浙江",
+   "logo": "http://tb.91kds.cn/tb/zjxctv.jpg",
+   "ename": "zjsxxc1",
+   "urls": [
+    "http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=4822776050-0-0-4962c7b74dc899703bfbba3439ce0fe2&extra_key=2vtD8BdG6zU_tdWMbQ3NhQgb0T-EUej6APZOEIIFMIXy-Qo8suohFB31MQ8Yfs4NbDBbjUuK1dm9poPK9TNHJYi1LmeV9yFZW7PGDnAVdPRc8Bfn3G_z-YHOF4oWZDkwlpDzJEnv0XpVyYEvaYWovw2FApRPUzlQ8OMBCXApCo07Yd3A2mNI9LAy51E0B4zV"
+   ]
+  },
+  {
    "tvgId": "zjsxxc2",
    "name": "新昌生活频道",
    "group": "浙江",
@@ -2219,6 +2263,16 @@
    "ename": "zjhztl1",
    "urls": [
     "https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw"
+   ]
+  },
+  {
+   "tvgId": "zjjhwy1",
+   "name": "武义新闻综合",
+   "group": "浙江",
+   "logo": "http://tb.91kds.cn/tb/zjjhwy.jpg",
+   "ename": "zjjhwy1",
+   "urls": [
+    "http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251"
    ]
   },
   {
@@ -2303,34 +2357,13 @@
    ]
   },
   {
-   "tvgId": "zjhutv2",
-   "name": "湖州公共民生",
-   "group": "浙江",
-   "logo": "http://tb.91kds.cn/tb/zjhutv.jpg",
-   "ename": "zjhutv2",
-   "urls": [
-    "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e"
-   ]
-  },
-  {
-   "tvgId": "zjhutv3",
-   "name": "湖州文化娱乐",
-   "group": "浙江",
-   "logo": "http://tb.91kds.cn/tb/zjhutv.jpg",
-   "ename": "zjhutv3",
-   "urls": [
-    "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887"
-   ]
-  },
-  {
    "tvgId": "zjhutv1",
    "name": "湖州新闻综合",
    "group": "浙江",
    "logo": "http://tb.91kds.cn/tb/zjhutv.jpg",
    "ename": "zjhutv1",
    "urls": [
-    "https://l.cztvcloud.com/channels/lantian/sxchannel05/1080p.m3u8",
-    "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865"
+    "https://l.cztvcloud.com/channels/lantian/sxchannel05/1080p.m3u8"
    ]
   },
   {
@@ -2637,6 +2670,26 @@
    ]
   },
   {
+   "tvgId": "ahmastv2",
+   "name": "马鞍山科教生活",
+   "group": "安徽",
+   "logo": "http://tb.91kds.cn/tb/ahmastv.jpg",
+   "ename": "ahmastv2",
+   "urls": [
+    "https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df"
+   ]
+  },
+  {
+   "tvgId": "ahmastv1",
+   "name": "马鞍山综合频道",
+   "group": "安徽",
+   "logo": "http://tb.91kds.cn/tb/ahmastv.jpg",
+   "ename": "ahmastv1",
+   "urls": [
+    "https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14"
+   ]
+  },
+  {
    "tvgId": "ahhbky1",
    "name": "淮北矿业新闻综合",
    "group": "安徽",
@@ -2905,6 +2958,16 @@
    "ename": "hbjmtv1",
    "urls": [
     "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8"
+   ]
+  },
+  {
+   "tvgId": "hbjmtv2",
+   "name": "荆门科教文旅",
+   "group": "湖北",
+   "logo": "http://tb.91kds.cn/tb/hbjmtv.jpg",
+   "ename": "hbjmtv2",
+   "urls": [
+    "http://stream.jmtv.com.cn/ggsh/sd/live.m3u8"
    ]
   },
   {
@@ -3255,6 +3318,7 @@
    "logo": "",
    "ename": "",
    "urls": [
+    "http://198.204.228.26/live/gxgj.m3u8",
     "http://192.151.150.154/live/gxgj.m3u8"
    ]
   },
@@ -3265,6 +3329,7 @@
    "logo": "",
    "ename": "",
    "urls": [
+    "http://198.204.228.26/live/gxxw.m3u8",
     "http://192.151.150.154/live/gxxw.m3u8"
    ]
   },
@@ -3452,16 +3517,6 @@
    ]
   },
   {
-   "tvgId": "scncyl1",
-   "name": "仪陇综合频道",
-   "group": "四川",
-   "logo": "http://tb.91kds.cn/tb/scyltv.jpg",
-   "ename": "scncyl1",
-   "urls": [
-    "https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6"
-   ]
-  },
-  {
    "tvgId": "sclihd1",
    "name": "会东综合频道",
    "group": "四川",
@@ -3644,6 +3699,16 @@
    "ename": "scgyzh1",
    "urls": [
     "http://live.zhgbtv.cn:3100/hlsram/live0/index.m3u8"
+   ]
+  },
+  {
+   "tvgId": "sclipg1",
+   "name": "普格综合频道",
+   "group": "四川",
+   "logo": "http://tb.91kds.cn/tb/sclipg.jpg",
+   "ename": "sclipg1",
+   "urls": [
+    "http://171.215.30.43:8086/0.m3u8"
    ]
   },
   {
@@ -4130,6 +4195,16 @@
    ]
   },
   {
+   "tvgId": "snxytv1",
+   "name": "咸阳综合频道",
+   "group": "陕西",
+   "logo": "http://tb.91kds.cn/tb/snxytv.jpg",
+   "ename": "snxytv1",
+   "urls": [
+    "https://player24.juyun.tv/camera/157309154.m3u8?auth_key=1733564583784-0-0-92f976b779ce12608d89bd13b72cfe9d"
+   ]
+  },
+  {
    "tvgId": "gsjygzh",
    "name": "嘉峪关综合",
    "group": "甘肃",
@@ -4477,6 +4552,7 @@
    "logo": "http://tb.91kds.cn/tb/bjchc.jpg",
    "ename": "chcdz",
    "urls": [
+    "http://198.204.228.26/live/chcdz.m3u8",
     "http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub"
    ]
   },
@@ -4488,6 +4564,7 @@
    "ename": "chcjt",
    "urls": [
     "http://192.151.150.154/live/chcjt.m3u8",
+    "http://198.204.228.26/live/chcjt.m3u8",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt",
     "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub"
    ]
